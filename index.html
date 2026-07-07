@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaviyashree T — Python &amp; AWS Cloud Developer</title>
+<meta name="description" content="Portfolio of Kaviyashree T, Python Developer and AWS Cloud Developer specializing in serverless data pipelines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-backdrop" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">KT<span class="nav-logo-dot">.</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">about</a>
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#skills">stack</a>
+      <a href="#contact">contact</a>
+    </nav>
+    <div class="nav-status" title="Currently employed, open to new roles">
+      <span class="status-dot"></span> open to opportunities
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile">
+    <a href="#about">about</a>
+    <a href="#experience">experience</a>
+    <a href="#projects">projects</a>
+    <a href="#skills">stack</a>
+    <a href="#contact">contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <p class="eyebrow mono">// dindigul, tamil nadu</p>
+      <h1 class="hero-name">Kaviyashree&nbsp;T</h1>
+      <p class="hero-role mono">
+        <span id="roleText">Python Developer</span><span class="cursor">_</span>
+      </p>
+      <p class="hero-desc">
+        I build serverless pipelines that turn raw documents into structured, usable data —
+        from S3 event triggers to Bedrock inference to a queryable database, with nothing
+        left idling in between.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">See the work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="hero-diagram" aria-hidden="true">
+      <p class="diagram-label mono">pipeline.yml — ai-pdf-extraction</p>
+      <svg viewBox="0 0 640 360" class="pipeline-svg" role="img" aria-label="Diagram of the AI powered PDF data extraction pipeline">
+        <defs>
+          <path id="pathA" d="M 90 60 L 90 150"/>
+          <path id="pathB" d="M 90 150 L 250 150"/>
+          <path id="pathC" d="M 250 150 L 250 60"/>
+          <path id="pathD" d="M 250 60 L 410 60"/>
+          <path id="pathE" d="M 410 60 L 410 150"/>
+          <path id="pathF" d="M 410 150 L 560 150"/>
+          <path id="pathG" d="M 560 150 L 560 260"/>
+        </defs>
+
+        <g class="conn">
+          <use href="#pathA"/><use href="#pathB"/><use href="#pathC"/>
+          <use href="#pathD"/><use href="#pathE"/><use href="#pathF"/><use href="#pathG"/>
+        </g>
+
+        <circle r="4" class="pulse" fill="var(--accent-teal)">
+          <animateMotion dur="6s" repeatCount="indefinite"
+            path="M 90 60 L 90 150 L 250 150 L 250 60 L 410 60 L 410 150 L 560 150 L 560 260"/>
+        </circle>
+        <circle r="4" class="pulse pulse-delay" fill="var(--accent-amber)">
+          <animateMotion dur="6s" begin="2s" repeatCount="indefinite"
+            path="M 90 60 L 90 150 L 250 150 L 250 60 L 410 60 L 410 150 L 560 150 L 560 260"/>
+        </circle>
+
+        <g class="node">
+          <rect x="35" y="30" width="110" height="34" rx="6"/>
+          <text x="90" y="51" class="mono">PDF Upload</text>
+        </g>
+        <g class="node">
+          <rect x="35" y="132" width="110" height="34" rx="6"/>
+          <text x="90" y="153" class="mono">Amazon S3</text>
+        </g>
+        <g class="node node-active">
+          <rect x="195" y="132" width="110" height="34" rx="6"/>
+          <text x="250" y="153" class="mono">AWS Lambda</text>
+        </g>
+        <g class="node">
+          <rect x="195" y="30" width="110" height="34" rx="6"/>
+          <text x="250" y="51" class="mono">Step Functions</text>
+        </g>
+        <g class="node node-active">
+          <rect x="355" y="30" width="110" height="34" rx="6"/>
+          <text x="410" y="51" class="mono">AWS Bedrock</text>
+        </g>
+        <g class="node">
+          <rect x="355" y="132" width="110" height="34" rx="6"/>
+          <text x="410" y="153" class="mono">Extracted JSON</text>
+        </g>
+        <g class="node">
+          <rect x="505" y="132" width="110" height="34" rx="6"/>
+          <text x="560" y="153" class="mono">Supabase</text>
+        </g>
+        <g class="node node-end">
+          <rect x="505" y="242" width="110" height="34" rx="6"/>
+          <text x="560" y="263" class="mono">Reporting</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <p class="eyebrow mono">01 — about</p>
+      <h2>Objective</h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-text">
+        I'm a Python developer working at the intersection of cloud infrastructure and applied AI.
+        Most of my day-to-day is spent designing serverless workflows on AWS — Lambda functions,
+        Step Functions, and Bedrock models — that take unstructured documents and turn them into
+        clean, structured records a business can actually query.
+      </p>
+      <p class="about-text">
+        I care about systems that don't waste anything: no server running when there's nothing
+        to process, no manual step where automation will do. Outside of pipelines, I build
+        responsive frontends with Astro and keep deployments simple with Docker and Coolify.
+      </p>
+      <div class="about-facts">
+        <div class="fact">
+          <span class="fact-num mono">2025</span>
+          <span class="fact-label">B.E. Computer Science, CGPA 8.37</span>
+        </div>
+        <div class="fact">
+          <span class="fact-num mono">1</span>
+          <span class="fact-label">production data pipeline shipped</span>
+        </div>
+        <div class="fact">
+          <span class="fact-num mono">6+</span>
+          <span class="fact-label">AWS services in active use</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="section-head">
+      <p class="eyebrow mono">02 — experience</p>
+      <h2>Where I've worked</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-marker">
+          <span class="status-dot status-dot-lg"></span>
+        </div>
+        <div class="timeline-content">
+          <div class="timeline-top">
+            <h3>Junior Developer</h3>
+            <span class="timeline-date mono">2025 — present</span>
+          </div>
+          <p class="timeline-org">Opalminds, Trichy</p>
+          <ul class="timeline-list">
+            <li>Develop AI-driven data extraction workflows using Python and cloud-native architectures.</li>
+            <li>Build serverless backend processing with AWS Lambda and cloud-based automation for AI extraction pipelines.</li>
+            <li>Build and maintain backend services integrated with Supabase for database management and authentication.</li>
+            <li>Write optimized SQL queries for data storage, reporting, and analytics.</li>
+            <li>Containerize applications with Docker and manage deployments through Coolify.</li>
+            <li>Develop responsive frontend interfaces with the Astro framework, integrating APIs and dynamic UI components.</li>
+            <li>Collaborate with the team using Git &amp; GitHub for version control and agile workflow management.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-head">
+      <p class="eyebrow mono">03 — projects</p>
+      <h2>Things I've built</h2>
+    </div>
+
+    <div class="project-card project-card-featured">
+      <div class="project-info">
+        <p class="project-tag mono">featured build</p>
+        <h3>AI-Powered PDF Data Extraction System</h3>
+        <p class="project-desc">
+          An intelligent document processing system that automatically pulls structured data
+          out of PDF files with no manual entry. A document lands in S3, a Step Functions
+          workflow wakes up, Lambda hands the content to Bedrock for extraction, and the
+          result lands in Supabase ready to query.
+        </p>
+        <ul class="project-list">
+          <li>Serverless, end-to-end automation via AWS Step Functions and Lambda</li>
+          <li>Event-driven storage and triggers using Amazon S3</li>
+          <li>AWS Bedrock models identify and extract relevant fields from documents</li>
+          <li>Extracted data stored in Supabase for analysis and reporting</li>
+          <li>Cut manual data entry effort significantly</li>
+        </ul>
+        <div class="chip-row">
+          <span class="chip">Python</span>
+          <span class="chip">AWS Lambda</span>
+          <span class="chip">Step Functions</span>
+          <span class="chip">Amazon S3</span>
+          <span class="chip">AWS Bedrock</span>
+          <span class="chip">Supabase</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-info">
+        <p class="project-tag mono">undergraduate build</p>
+        <h3>Gesture-Controlled Presentation Navigation System</h3>
+        <p class="project-desc">
+          A computer-vision system that lets a presenter move through slides using hand
+          gestures alone — no mouse, no keyboard, no clicker.
+        </p>
+        <ul class="project-list">
+          <li>Real-time hand gesture recognition using image processing techniques</li>
+          <li>Touchless slide navigation for a more accessible presentation flow</li>
+          <li>Demonstrated live in academic presentations</li>
+        </ul>
+        <div class="chip-row">
+          <span class="chip">Python</span>
+          <span class="chip">OpenCV</span>
+          <span class="chip">Computer Vision</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-head">
+      <p class="eyebrow mono">04 — stack</p>
+      <h2>What I work with</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <p class="skill-card-title mono">backend &amp; data</p>
+        <div class="chip-row">
+          <span class="chip">Python</span>
+          <span class="chip">SQL</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <p class="skill-card-title mono">cloud &amp; devops</p>
+        <div class="chip-row">
+          <span class="chip">AWS Lambda</span>
+          <span class="chip">Docker</span>
+          <span class="chip">Coolify</span>
+          <span class="chip">Supabase</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <p class="skill-card-title mono">frontend</p>
+        <div class="chip-row">
+          <span class="chip">Astro</span>
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Responsive Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="section-head">
+      <p class="eyebrow mono">05 — education</p>
+      <h2>Academic background</h2>
+    </div>
+    <div class="edu-card">
+      <div>
+        <h3>B.E., Computer Science and Engineering</h3>
+        <p class="project-org">NSN College of Engineering and Technology, Anna University</p>
+      </div>
+      <div class="edu-meta">
+        <span class="chip chip-solid mono">CGPA 8.37</span>
+        <span class="timeline-date mono">2025</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-contact" id="contact">
+    <div class="section-head">
+      <p class="eyebrow mono">06 — contact</p>
+      <h2>Let's build something</h2>
+    </div>
+    <p class="about-text contact-lead">
+      Open to Python and AWS cloud development roles. The fastest way to reach me is email —
+      I'll usually reply within a day.
+    </p>
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:kaviya916916@gmail.com">
+        <span class="contact-label mono">email</span>
+        <span class="contact-value">kaviya916916@gmail.com</span>
+      </a>
+      <a class="contact-card" href="tel:+919865065916">
+        <span class="contact-label mono">phone</span>
+        <span class="contact-value">+91 98650 65916</span>
+      </a>
+      <a class="contact-card" href="https://github.com/tkaviyashree" target="_blank" rel="noopener">
+        <span class="contact-label mono">github</span>
+        <span class="contact-value">github.com/tkaviyashree</span>
+      </a>
+      <a class="contact-card" href="https://www.linkedin.com/in/kaviyashree-t-b26458298" target="_blank" rel="noopener">
+        <span class="contact-label mono">linkedin</span>
+        <span class="contact-value">kaviyashree-t</span>
+      </a>
+      <div class="contact-card contact-card-static">
+        <span class="contact-label mono">location</span>
+        <span class="contact-value">Dindigul, Tamil Nadu, India</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="mono">© <span id="year"></span> Kaviyashree T — built with HTML, CSS &amp; JS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
